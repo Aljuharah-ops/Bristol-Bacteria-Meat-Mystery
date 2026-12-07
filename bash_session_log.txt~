@@ -1,0 +1,148 @@
+    1  ssh -x so26977@bp1-login.acrc.bris.ac.uk
+    2  ssh -x so26977@bp1-login.acrc.bris.ac.uk
+    3  pwd
+    4  echo@
+    5  echo "s1 AGTGGTCA" > seq1.txt
+    6  echo "s1 AGTGGTCA" > notes.txt
+    7  echo -e "s1\nAGTGGTCA" > seq1.txt
+    8  echo hello
+    9  echo s1 AGTGGTCA
+   10  echo This is line 1
+   11  pwd
+   12  echo "Frist"; echo "Second"
+   13  echo "s1 AGTGGTCA"; echo "s2 AGTGGTCA"
+   14  echo "This is line 1"; echo "This is line 2" >> notes.txt cat notes.txt
+   15  echo "This is line 3"
+   16  echo "line" > test.txt && echo "line2" >> test.txt || echo "line3" > test.txt
+   17  echo "line1" > test.txt && echo "line2" >> test.txt || echo "line3" > test.txt
+   18  echo "line1" || echo "line2" | echo
+   19  is *.txt
+   20  ls *.txt
+   21  ls file?.txt
+   22  ls file{AB}.log
+   23  echo "hello"
+   24  print("Hello, Python")
+   25  print("Hello, Python!")
+   26  pwd
+   27  ls
+   28  mkdir bash_practice
+   29  cd bash_practice
+   30  pwd
+   31  touch file1.txt file2.txt
+   32  ls
+   33  echo "Hello Bach" > file1.txt
+   34  echo "Goodbye Bach" > file2.txt
+   35  ssh
+   36  so26977@bristol.ac.uk
+   37  ls ~/Downloads
+   38  ls ~/Downloads/*zip
+   39  so26977@bp1-login.acrc.bris.ac.uk
+   40  ssh
+   41  so26977@bp1-login.acrc.bris.ac.uk
+   42  pwd
+   43  ssh
+   44  so26977@bp1-login.acrc.bris.ac.uk
+   45  mkdir -p ¬/practicalFasqc
+   46  cd ¬/practicalFastqc
+   47  pwd
+   48  exit
+   49  ssh
+   50  pwd
+   51  ls
+   52  ls
+   53  git hip
+   54  cd git hip
+   55  cd "git hip"
+   56  pwd
+   57  ls
+   58  unzip sequences_by_outlet.zip
+   59  cd sequences_by_outlet
+   60  ls
+   61  cd outlet_01
+   62  ls
+   63  head seq013.fasta
+   64  sed 's/^>/>outlet_01_/'seq013.fasta
+   65  sed 's/^>/>outlet_01_/' seq013.fasta
+   66  cd ..
+   67  pwd
+   68  ls
+   69  mkdir "Next git hip"
+   70  ls
+   71  cd outlet_01
+   72  pwd
+   73  sed 's/^>/>outlet_01_/' seq013.fasta > ../ 'Next git hip'/ outlet_01_seq013.fasta
+   74  sed 's/^>/>outlet_01_/' seq013.fasta > "../../Next git hip/outlet_01_seq013.fasta"
+   75  sed 's/^>/>outlet_01_/' seq013.fasta > "../../'Next git hip'/outlet_01_seq013.fasta"
+   76  pwd
+   77  cd ..
+   78  ls 
+   79  rmidr 'Next git hip'
+   80  rmidr "Next git hip"
+   81  rmidr [200~'Next git hip'~
+   82  ls
+   83  mkdir working
+   84  ls
+   85  pwd 
+   86  ls ..
+   87  cd 
+   88  pwd
+   89  ls
+   90  cd git hip
+   91  cd "git hip"
+   92  pwd
+   93  ls
+   94  unzip sequences_by_outlet.zip
+   95  pwd
+   96  ls
+   97  pwd
+   98  ls
+   99  cd "git hip"
+  100  ls
+  101  unzip sequences_by_outlet.zip
+  102  ls
+  103  cd sequences_by_outlet
+  104  ls
+  105  cd outlet_01
+  106  ls
+  107  head seq013.fasta
+  108  sed 's/^>/>outlet_01_/'seq013.fasta
+  109  sed 's/^>/>outlet_01_/ ' seq013.fasta
+  110  cd ..
+  111  pwd
+  112  ls
+  113  mkdir working
+  114  cd outlet_01
+  115  sed 's/^>/>outlet_01_/ ' seq013.fasta > ../working/outlet_01_seq013.fasta
+  116  ls ../working
+  117  head -n 1 ../working/outlet_01_seq013.fasta
+  118  pwd
+  119  for i in *.fasta; do echo "$i"; done
+  120  for i in *.fasta; do sed 's/^>/>outlet_01_/' "$i" > "../working/outlet_01_$i"; done
+  121  pwd
+  122  ls ../working
+  123  head -n 1 ../working/outlet_01_seq050.fasta
+  124  cd ..
+  125  pwd 
+  126  ls 
+  127  for outlet in outlet_*; do for i in $outlet/*.fasta; do echo "$outlet" "$i"; done; done
+  128  for outlet in outlet_*; do for i in $outlet/*.fasta; do echo "$outlet" "$i"; done; done | wc -l
+  129  for outlet in outlet_*; do for i in $outlet/*.fasta; do sed "s/^>/>${outlet}_/" "$i" > "working/${outlet}_$(basename "$i")"; done; done
+  130  ls working | wc -l
+  131  cat working/*.fasta | grep -c ">"
+  132  cat working/*.fasta | grep ">" | sort | uniq -d
+  133  pwd
+  134  nano 01_prepare_data.sh
+  135  cat 01_prepare_data.sh
+  136  pwd
+  137  chmod +x 01_prepare_data.sh
+  138  ls -l 01_prepare_data.sh
+  139  ./01_prepare_data.sh
+  140  ls working | wc -l
+  141  cat working/*.fasta | grep -c ">"
+  142  cat working/*.fasta | grep ">" | sort | uniq -d
+  143  git --version
+  144  pwd
+  145  ls
+  146  cat working/*.fasta > all_sequences.fasta
+  147  grep -c ">" all_sequences.fasta
+  148  history > bash_session_log.txt~
